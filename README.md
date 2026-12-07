@@ -2,7 +2,7 @@
 
 <h1>Syed Ashraf S.N</h1>
 
-<p><strong>Software Developer &nbsp;·&nbsp; Full-Stack &nbsp;·&nbsp; Tech Enthusiast</strong></p>
+<p><strong>IT Support / Service Desk Analyst &nbsp;|&nbsp; B.Sc. Computer Science &nbsp;|&nbsp; Junior Software Developer</strong></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=22d3ee&height=80&section=header&fontSize=0" width="100%"/>
 
@@ -19,63 +19,29 @@
 
 ---
 
-## 🧑‍💻 About Me
+## About Me
 
-- 🎓 Recent **B.Sc Computer Science** graduate (CGPA: 8.44 / 10.0)
-- 💼 **Software Development Intern** @ Chennai Metro Rail Limited — built a staff management dashboard serving 200+ employees
-- 🔭 Currently building full-stack AI/ML-powered web apps with **React**, **Flask**, and **Python**
-- 🌱 Exploring **NLP**, **Transformers**, and scalable REST API design
-- 🚀 Looking for **Software Developer** or **Full-Stack Developer** roles
+Computer Science graduate with hands-on experience building secure web applications and an interest in practical IT support. I am pursuing **IT Support / Service Desk Analyst** and **Junior Software Developer** opportunities, bringing a foundation in troubleshooting, networking, service-desk practices, and full-stack development.
 
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React_18-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Backend & APIs**
-
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-**Databases**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**ML & Data**
-
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-</div>
+- **Education:** B.Sc. in Computer Science, St. Thomas College of Arts and Science, Chennai (CGPA: 8.44/10.0)
+- **Internship:** Software Development Intern with the IT Wing at Chennai Metro Rail Limited
 
 ---
 
-## 🚀 Featured Projects
+## Skills
+
+- **Languages:** Python · JavaScript · TypeScript · Java
+- **Frontend:** React 18 · HTML5 · CSS3
+- **Backend:** Flask · Flask-CORS · REST API Design · Node.js
+- **Databases:** MySQL · MongoDB
+- **Cloud:** AWS (EC2 · S3 · IAM · Lambda · RDS)
+- **Tools:** Git · GitHub · Render · Vercel · VS Code · Linux · MS Office · GitHub Copilot · ChatGPT · Claude Code
+- **Concepts:** Object-Oriented Programming (OOP) · Data Structures & Algorithms · Software Development Life Cycle (SDLC)
+- **Support Skills:** Windows troubleshooting · OS installation · Networking basics (TCP/IP, DNS, DHCP) · Ticketing & SLA awareness · Remote support · Documentation / Knowledge base · ITIL basics
+
+---
+
+## Featured Projects
 
 <div align="center">
 
@@ -107,8 +73,8 @@
     <tr>
       <td align="center">🗂️</td>
       <td><strong>Staff Management Dashboard</strong></td>
-      <td>Internal dashboard for Chennai Metro Rail Limited (200+ employees) with RBAC, optimized data retrieval, and secure authentication</td>
-      <td><sub>Python · Flask · Flask-CORS · SQL · HTML5 · CSS3</sub></td>
+      <td>Internal dashboard for Chennai Metro Rail Limited with contractor records, bill tracking, Electronic Performance Bank Guarantee information, role-based access, and secure authentication</td>
+      <td><sub>Python · Flask · PostgreSQL · JavaScript · HTML5 · CSS3</sub></td>
       <td align="center"><a href="https://github.com/Mukesh-sankaran/Reminder-dashboard-cmrl-itwing">📂 Code</a></td>
     </tr>
   </tbody>
@@ -118,79 +84,35 @@
 
 ---
 
-## 💼 Experience
+## Experience
 
-<div align="center">
+### Software Development Intern — Chennai Metro Rail Limited, IT Wing
 
-<table>
-  <tr>
-    <td valign="top">
-      <strong>Software Development Intern</strong><br/>
-      <em>Chennai Metro Rail Limited &nbsp;·&nbsp; IT Wing</em>
-      <br/><br/>
-      &nbsp;&nbsp;▸&nbsp; Built a staff management dashboard for <strong>200+ IT Wing employees</strong>, reducing manual data access time by <strong>~30%</strong><br/>
-      &nbsp;&nbsp;▸&nbsp; Implemented <strong>Role-Based Access Control (RBAC)</strong> with department-level data segregation, improving access security by <strong>~40%</strong><br/>
-      &nbsp;&nbsp;▸&nbsp; Optimized backend validation &amp; input sanitization, reducing unauthorized access attempts and data errors by <strong>~25%</strong>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
-      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-    </td>
-    <td valign="top" width="160" align="center" style="white-space:nowrap">
-      <b>Jan 2026 – Feb 2026</b>
-    </td>
-  </tr>
-  <tr><td colspan="2"><hr/></td></tr>
-  <tr>
-    <td valign="top">
-      <strong>Project Lead — Machine Learning &amp; Deep Learning Intern</strong><br/>
-      <em>G-TEC Computer Education &nbsp;·&nbsp; Anna Nagar, Chennai</em>
-      <br/><br/>
-      &nbsp;&nbsp;▸&nbsp; Led the complete development of a <strong>Career Path Prediction System</strong> using ML models to guide students and professionals in career decisions<br/>
-      &nbsp;&nbsp;▸&nbsp; Managed four teams: Frontend, Data Collection &amp; Preprocessing, Backend, and Testing &amp; Debugging<br/>
-      &nbsp;&nbsp;▸&nbsp; Built a predictive model using <strong>Random Forest</strong> and advanced ML models, achieving optimal accuracy through iterative fine-tuning<br/>
-      &nbsp;&nbsp;▸&nbsp; Applied regression and classification algorithms to solve real-world problems using Python<br/>
-      &nbsp;&nbsp;▸&nbsp; Conducted daily team meetings to ensure productivity and continuous project improvement
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
-      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Joblib-grey?style=flat-square"/>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-    </td>
-    <td valign="top" width="160" align="center" style="white-space:nowrap">
-      <b>Jun 2025 – Jul 2025</b>
-    </td>
-  </tr>
-</table>
+*Jan 2026 – Feb 2026*
 
-</div>
+- Built a web dashboard for managing contractor records, bill tracking, and Electronic Performance Bank Guarantee (EPBG) information using Flask, PostgreSQL, and vanilla JavaScript.
+- Implemented role-based access controls with server-side checks: authenticated users can view records, while admin users can save data across the dashboard modules.
+- Added document-attachment support, an email OTP password-reset flow, and light/dark theme options.
+- Configured the application for Render deployment, with Gunicorn serving the Flask backend and PostgreSQL for persistent data.
+
+**Technologies:** Flask · PostgreSQL · JavaScript · Gunicorn · Render · HTML5 · CSS3
+
+### Project Lead — Machine Learning & Deep Learning Intern, G-TEC Computer Education
+
+*Anna Nagar, Chennai · Jun 2025 – Jul 2025*
+
+- Led development of a Career Path Prediction System using machine-learning models to support career decisions.
+- Coordinated four teams: Frontend, Data Collection & Preprocessing, Backend, and Testing & Debugging.
+- Built and fine-tuned predictive models, including Random Forest, and applied regression and classification techniques using Python.
+- Facilitated regular team meetings to support delivery and continuous project improvement.
 
 ---
 
-## 🎓 Education
+## Education
 
-<div align="center">
-
-<table>
-  <tr>
-    <td valign="top">
-      <strong>B.Sc in Computer Science</strong><br/>
-      <em>St. Thomas College of Arts and Science, Chennai</em>
-      <br/><br/>
-      &nbsp;&nbsp;▸&nbsp; CGPA: <strong>8.44 / 10.0</strong>
-    </td>
-    <td valign="top" width="160" align="center" style="white-space:nowrap">
-      <b>2023 – 2026</b>
-    </td>
-  </tr>
-</table>
-
-</div>
+**B.Sc. in Computer Science**  
+St. Thomas College of Arts and Science, Chennai · 2023–2026  
+CGPA: **8.44 / 10.0**
 
 ---
 
