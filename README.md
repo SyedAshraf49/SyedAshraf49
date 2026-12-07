@@ -110,8 +110,8 @@ Computer Science graduate with hands-on experience building secure web applicati
 
 ## Education
 
-**B.Sc. in Computer Science**  
-St. Thomas College of Arts and Science, Chennai · 2023–2026  
+**B.Sc. in Computer Science**<br/>
+St. Thomas College of Arts and Science, Chennai · 2023–2026<br/>
 CGPA: **8.44 / 10.0**
 
 ---
