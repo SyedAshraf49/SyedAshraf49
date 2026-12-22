@@ -23,7 +23,7 @@
 
 Computer Science graduate with hands-on experience building secure web applications and an interest in practical IT support. I am pursuing **IT Support / Service Desk Analyst** and **Junior Software Developer** opportunities, bringing a foundation in troubleshooting, networking, service-desk practices, and full-stack development.
 
-- **Education:** B.Sc. in Computer Science, St. Thomas College of Arts and Science, Chennai (CGPA: 8.44/10.0)
+- **Education:** B.Sc. in Computer Science, St. Thomas College of Arts and Science, Chennai (CGPA: 8.03/10.0)
 - **Internship:** Software Development Intern with the IT Wing at Chennai Metro Rail Limited
 
 ---
@@ -112,7 +112,7 @@ Computer Science graduate with hands-on experience building secure web applicati
 
 **B.Sc. in Computer Science**<br/>
 St. Thomas College of Arts and Science, Chennai · 2023–2026<br/>
-CGPA: **8.44 / 10.0**
+CGPA: **8.03 / 10.0**
 
 ---
 
