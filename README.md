@@ -64,6 +64,13 @@ Computer Science graduate with hands-on experience building secure web applicati
       <td align="center"><a href="https://github.com/SyedAshraf49/HateSheildAI-V3">📂 Code</a><br/><a href="https://hatesheildai-v3.onrender.com">🌐 Live</a></td>
     </tr>
     <tr>
+      <td align="center">🧾</td>
+      <td><strong>Invoice Processing Automation</strong></td>
+      <td>Dual implementation of synthetic invoice validation and prioritization in Power Automate Desktop and Python, producing an Excel summary and run log with row- and file-level error handling.</td>
+      <td><sub>Power Automate Desktop · Python · pandas · openpyxl · CSV · Excel automation · Data validation · Error handling · Logging</sub></td>
+      <td align="center"><a href="https://github.com/SyedAshraf49/Power-automate-rpa_">📂 Code</a></td>
+    </tr>
+    <tr>
       <td align="center"><code>&gt;_</code></td>
       <td><strong>Career Path Predictor</strong></td>
       <td>Multi-model ML pipeline combining MBTI personality + work values data to generate ranked career recommendations with downloadable PDF reports</td>
@@ -76,13 +83,6 @@ Computer Science graduate with hands-on experience building secure web applicati
       <td>Internal dashboard for Chennai Metro Rail Limited with contractor records, bill tracking, Electronic Performance Bank Guarantee information, role-based access, and secure authentication</td>
       <td><sub>Python · Flask · PostgreSQL · JavaScript · HTML5 · CSS3</sub></td>
       <td align="center"><a href="https://github.com/Mukesh-sankaran/Reminder-dashboard-cmrl-itwing">📂 Code</a></td>
-    </tr>
-    <tr>
-      <td align="center">🧾</td>
-      <td><strong>Invoice Processing Automation</strong></td>
-      <td>Dual implementation of synthetic invoice validation and prioritization in Power Automate Desktop and Python, producing an Excel summary and run log with row- and file-level error handling.</td>
-      <td><sub>Power Automate Desktop · Python · pandas · openpyxl · CSV · Excel automation · Data validation · Error handling · Logging</sub></td>
-      <td align="center"><a href="https://github.com/SyedAshraf49/Power-automate-rpa_">📂 Code</a></td>
     </tr>
   </tbody>
 </table>
