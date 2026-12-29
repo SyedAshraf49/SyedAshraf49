@@ -77,6 +77,13 @@ Computer Science graduate with hands-on experience building secure web applicati
       <td><sub>Python · Flask · PostgreSQL · JavaScript · HTML5 · CSS3</sub></td>
       <td align="center"><a href="https://github.com/Mukesh-sankaran/Reminder-dashboard-cmrl-itwing">📂 Code</a></td>
     </tr>
+    <tr>
+      <td align="center">🧾</td>
+      <td><strong>Invoice Processing Automation</strong></td>
+      <td>Dual implementation of synthetic invoice validation and prioritization in Power Automate Desktop and Python, producing an Excel summary and run log with row- and file-level error handling.</td>
+      <td><sub>Power Automate Desktop · Python · pandas · openpyxl · CSV · Excel automation · Data validation · Error handling · Logging</sub></td>
+      <td align="center"><a href="https://github.com/SyedAshraf49/Power-automate-rpa_">📂 Code</a></td>
+    </tr>
   </tbody>
 </table>
 
